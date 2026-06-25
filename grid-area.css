@@ -1,0 +1,75 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+.page {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "logo logo logo nav nav nav nav nav nav nav"
+        "cont cont cont cont cont cont cont sid sid sid"
+        "footer footer footer footer footer footer footer footer footer footer";
+}
+
+/* Header Logo */
+h2 {
+    grid-area: logo;
+    background: #1e3a8a;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    grid-area: nav;
+    background: #2563eb;
+    color: white;
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: end;
+    gap: 40px;
+}
+
+li {
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+li:hover {
+    color: #dbeafe;
+}
+
+/* Content */
+section {
+    grid-area: cont;
+    background: #1c49755b;
+    color: white;
+    padding: 20px;
+}
+
+/* Sidebar */
+aside {
+    grid-area: sid;
+    background: #e2e8f0;
+    color: #1f2937;
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    grid-area: footer;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+}
