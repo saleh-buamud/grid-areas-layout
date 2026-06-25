@@ -31,7 +31,7 @@ A simple web page layout built with CSS Grid and Grid Template Areas.
 
 ## Screenshot
 
-[Project Screenshot](Screenshot 2026-06-26 035822.png)
+[Project Screenshot](screenshot.png)
 
 ## Author
 
